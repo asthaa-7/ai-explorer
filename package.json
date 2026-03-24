@@ -1,0 +1,15 @@
+{
+  "name": "ai-explorer",
+  "version": "1.0.0",
+  "description": "AI Exploratory Testing Agent — powered by Claude + Playwright",
+  "main": "agent.js",
+  "scripts": {
+    "explore":        "node agent.js",
+    "install:browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.44.0",
+    "playwright":       "^1.44.0",
+    "dotenv":           "^16.4.5"
+  }
+}
